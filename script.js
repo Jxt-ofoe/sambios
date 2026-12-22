@@ -95,7 +95,7 @@
       title: '16-Channel IP CCTV Setup',
       location: 'Illustrative office project',
       category: 'CCTV',
-      img: 'images/project-office-cctv.jpg',
+      img: 'images/project-office-cctv.webp',
       alt: '16-channel IP CCTV camera system installed at an office in a sample office',
       scope: [
         'Site survey & camera positioning plan',
@@ -114,7 +114,7 @@
       title: 'Structured Cat6 Cabling & Mesh Wi-Fi',
       location: 'Illustrative warehouse project',
       category: 'Networking',
-      img: 'images/project-warehouse-cabling-wifi.jpg',
+      img: 'images/project-warehouse-cabling-wifi.webp',
       alt: 'Structured Cat6 network cabling and patch panel installation at a warehouse in a sample warehouse',
       scope: [
         '48 Cat6a data points across the warehouse',
@@ -133,7 +133,7 @@
       title: 'Biometric Access Control System',
       location: 'Illustrative office project',
       category: 'Access Control',
-      img: 'images/project-office-access-control.jpg',
+      img: 'images/project-office-access-control.webp',
       alt: 'Biometric fingerprint access control system installed at a corporate office in a sample office',
       scope: [
         '4-door fingerprint access control',
@@ -152,7 +152,7 @@
       title: 'High-Density Warehouse Wi-Fi',
       location: 'Illustrative logistics project',
       category: 'Networking',
-      img: 'images/project-warehouse-wifi.jpg',
+      img: 'images/project-warehouse-wifi.webp',
       alt: 'Enterprise Wi-Fi access points installed inside a logistics warehouse in a sample warehouse',
       scope: [
         'RF site survey to map dead zones',
@@ -171,7 +171,7 @@
       title: 'Video Intercom & Electric Fence',
       location: 'Illustrative residential project',
       category: 'Access Control',
-      img: 'images/project-residential-video-intercom.jpg',
+      img: 'images/project-residential-video-intercom.webp',
       alt: 'Video intercom door station installed at a residential gate in a sample residence',
       scope: [
         '2-way video intercom at the main gate',
@@ -190,7 +190,7 @@
       title: 'Server Rack Build & Maintenance',
       location: 'Illustrative office project',
       category: 'Networking',
-      img: 'images/project-office-server-rack.jpg',
+      img: 'images/project-office-server-rack.webp',
       alt: 'Organized server rack with network switches and patch panels set up in an office in a sample office',
       scope: [
         'New 12U wall rack installation',
