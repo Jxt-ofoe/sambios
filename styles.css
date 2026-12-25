@@ -813,8 +813,8 @@ button { font-family: inherit; }
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background: var(--dark-deep);
-  color: var(--muted-light);
+  background: #0C1B3A;
+  color: #CBD5E1;
   padding-top: clamp(3.5rem, 7vw, 5rem);
 }
 .footer-grid {
@@ -832,17 +832,18 @@ button { font-family: inherit; }
   margin-bottom: 1.05rem;
 }
 .footer-col ul li { margin-bottom: .55rem; font-size: .93rem; }
-.footer-col a { color: var(--muted-light); transition: color .2s ease; }
+.footer-col a { color: #CBD5E1; transition: color .2s ease; }
 .footer-col a:hover { color: var(--brand-light); }
-.footer-areas { margin-top: .9rem; font-size: .8rem; line-height: 1.7; color: #71717A; }
+.footer-areas { margin-top: .9rem; font-size: .8rem; line-height: 1.7; color: #94A3B8; }
 .footer-bottom {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: .5rem;
-  border-top: 1px solid rgba(255, 255, 255, .08);
+  border-top: 1px solid rgba(255, 255, 255, .12);
   padding: 1.3rem 0;
   font-size: .85rem;
+  color: #94A3B8;
 }
 
 /* ---------- Floating WhatsApp ---------- */
