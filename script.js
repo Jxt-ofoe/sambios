@@ -47,7 +47,7 @@
   var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
 
   document.querySelectorAll(
-    '.services-grid, .projects-grid, .why-cards, .steps, .faq-list, .area-tags, .trust-bar'
+    '.services-grid, .solutions-grid, .training-gallery, .training-courses, .training-benefits, .projects-grid, .why-cards, .steps, .faq-list, .area-tags, .trust-bar'
   ).forEach(function (group) {
     Array.prototype.slice.call(group.querySelectorAll('.reveal')).forEach(function (el, i) {
       el.style.transitionDelay = Math.min(i * 70, 420) + 'ms';
@@ -83,7 +83,7 @@
         }
       });
     }, { rootMargin: '-40% 0px -55% 0px' });
-    ['services', 'projects', 'why-us', 'faq', 'contact'].forEach(function (id) {
+    ['services', 'training', 'projects', 'why-us', 'faq', 'contact'].forEach(function (id) {
       var s = document.getElementById(id);
       if (s) spy.observe(s);
     });
